@@ -36,7 +36,7 @@
 
 <table>
   <tr>
-    <td width="33%" align="center" style="vertical-align: top; padding: 12px;">
+    <td width="50%" align="center" style="vertical-align: top; padding: 12px;">
       <a href="https://academy.claude.com/verify/068399130a0bfaf44506c8257ff94e7e" target="_blank">
         <img src="./assets/badge-claude-academy.png" width="100%" style="border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.25);" alt="Claude Academy: Teaching AI Fluency" />
       </a>
@@ -45,18 +45,29 @@
       <sub>Teaching AI Fluency</sub><br/>
       <small><a href="https://academy.claude.com/verify/068399130a0bfaf44506c8257ff94e7e"><code>068399130a...4e7e ↗</code></a></small>
     </td>
-    <td width="33%" align="center" style="vertical-align: top; padding: 12px;">
+    <td width="50%" align="center" style="vertical-align: top; padding: 12px;">
+      <a href="https://coursera.org/verify/PIBN8RLPVE4D" target="_blank">
+        <img src="./assets/badge-google-responsible-ai.png" width="100%" style="border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.25);" alt="Google Cloud • Coursera: Responsible AI for Developers: Interpretability & Transparency" />
+      </a>
+      <br/><br/>
+      <b>Google Cloud • Coursera</b><br/>
+      <sub>Responsible AI for Developers: Interpretability & Transparency</sub><br/>
+      <small><a href="https://coursera.org/verify/PIBN8RLPVE4D"><code>PIBN8RLPVE4D ↗</code></a></small>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" style="vertical-align: top; padding: 12px;">
       <a href="https://www.skills.google/public_profiles/7b6969e6-8ad3-4cf5-9d4f-a05f45ab7d1b/badges/28039998" target="_blank">
-        <img src="./assets/badge-google-agents-mcp.png" width="85%" style="margin-top: 8px;" alt="Build Collaborative Multi-Agent Systems with ADK & MCP" />
+        <img src="./assets/badge-google-agents-mcp.png" width="65%" style="margin-top: 8px;" alt="Build Collaborative Multi-Agent Systems with ADK & MCP" />
       </a>
       <br/><br/>
       <b>Google Skills</b><br/>
       <sub>Multi-Agent Systems (ADK & MCP)</sub><br/>
       <small><a href="https://www.skills.google/public_profiles/7b6969e6-8ad3-4cf5-9d4f-a05f45ab7d1b/badges/28039998">Verificar Credencial ↗</a></small>
     </td>
-    <td width="33%" align="center" style="vertical-align: top; padding: 12px;">
+    <td width="50%" align="center" style="vertical-align: top; padding: 12px;">
       <a href="https://www.skills.google/public_profiles/7b6969e6-8ad3-4cf5-9d4f-a05f45ab7d1b/badges/29119270" target="_blank">
-        <img src="./assets/badge-google-mlops-genai.png" width="85%" style="margin-top: 8px;" alt="MLOps for Generative AI" />
+        <img src="./assets/badge-google-mlops-genai.png" width="65%" style="margin-top: 8px;" alt="MLOps for Generative AI" />
       </a>
       <br/><br/>
       <b>Google Skills</b><br/>
