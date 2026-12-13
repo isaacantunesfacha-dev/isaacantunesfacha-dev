@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 44" width="270" height="44" role="img" aria-label="Gina AI Lab: gina-training-lab">
+<title>Gina AI Lab — gina-training-lab</title>
+<style>.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+.b{font-weight:700}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="269" height="43" rx="21.5" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(15,13) scale(0.75)" fill="none" stroke="#3fb950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v6L4.5 18a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 8V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></g>
+<text x="40" y="27" font-size="14" fill="#e6edf3" class="sans b">Gina AI Lab</text>
+<text x="252" y="26.5" text-anchor="end" font-size="12.5" fill="#8b949e" class="mono">training-lab ↗</text>
+</svg>
