@@ -20,9 +20,9 @@
       </p>
       <div align="left">
         <a href="https://gina-intell.vercel.app/en"><img src="./assets/pill-demo-dark.svg" height="34" alt="Interactive Demo"></a>
-        <a href="https://isaac-antunes.github.io/gina-crm/en/"><img src="./assets/pill-consulting-dark.svg" height="34" alt="Web & CRM Consulting"></a>
+        <a href="https://github.com/isaacantunesfacha-dev/gina-training-lab"><img src="./assets/pill-lab-dark.svg" height="34" alt="Gina AI Lab"></a>
         <a href="https://www.linkedin.com/in/isaacnandes/"><img src="./assets/pill-linkedin-dark.svg" height="34" alt="LinkedIn"></a>
-        <a href="mailto: mac_isac@hotmail.com"><img src="https://img.shields.io/badge/Email-iantunessp%40gmail.com-0EA5E9?style=flat-square&logo=gmail&logoColor=white" height="34" alt="Email"></a>
+        <a href="mailto:iantunessp@gmail.com"><img src="https://img.shields.io/badge/Email-iantunessp%40gmail.com-0EA5E9?style=flat-square&logo=gmail&logoColor=white" height="34" alt="Email"></a>
       </div>
     </td>
   </tr>
