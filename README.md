@@ -139,13 +139,13 @@
 ### 🚀 `Projetos em Destaque & Soluções`
 
 <p align="center">
-  <a href="https://github.com/Isaac-Antunes/gina-training-lab">
+  <a href="https://github.com/isaacantunesfacha-dev/gina-training-lab">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/card-gina-lab-dark.svg">
       <img src="./assets/card-gina-lab-light.svg" width="49%" alt="gina-training-lab — Lifecycle Training Engine" />
     </picture>
   </a>
-  <a href="https://github.com/Isaac-Antunes/gina-crm">
+  <a href="https://github.com/isaacantunesfacha-dev/gina-crm">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/card-gina-crm-dark.svg">
       <img src="./assets/card-gina-crm-light.svg" width="49%" alt="gina-crm — Metodologia & Brand System" />
