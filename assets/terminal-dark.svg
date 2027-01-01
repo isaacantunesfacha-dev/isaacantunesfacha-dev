@@ -52,10 +52,10 @@
 <g class="u" style="animation-delay:0.70s">
   <rect x="40" y="360" width="1120" height="148" rx="10" fill="#0d1117" stroke="#30363d"/>
   <text x="64" y="392" font-size="14" fill="#7fc453" class="mono b">✔ Deterministic CRM &amp; Context-Engineering Suite:</text>
-  <text x="485" y="392" font-size="14" fill="#e6edf3" class="mono">47 / 47 passed (100% · 0 external API calls)</text>
+  <text x="485" y="392" font-size="14" fill="#e6edf3" class="mono">49 / 49 passed (100% · 0 external API calls)</text>
 
   <text x="64" y="418" font-size="14" fill="#7fc453" class="mono b">✔ Node Integration, Loopback &amp; Parity Tests:</text>
-  <text x="485" y="418" font-size="14" fill="#e6edf3" class="mono">50 / 50 passed (29/29 TypeScript ↔ Apex parity)</text>
+  <text x="485" y="418" font-size="14" fill="#e6edf3" class="mono">104 / 104 passed (29/29 TypeScript ↔ Apex parity)</text>
 
   <text x="64" y="444" font-size="14" fill="#7fc453" class="mono b">✔ Static Prompt-Injection &amp; Unicode Scanner:</text>
   <text x="485" y="444" font-size="14" fill="#e6edf3" class="mono">0 unallowlisted findings across repository</text>
